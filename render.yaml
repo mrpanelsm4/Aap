@@ -6,7 +6,7 @@ services:
     buildCommand: pip install -r requirements.txt
     startCommand: python app.py
     envVars:
-      - key: ADMIN_PASSWORD
+      - key: asad@#80
         sync: false
       - key: DATA_DIR
         value: /var/data
