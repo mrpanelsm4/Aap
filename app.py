@@ -3,9 +3,9 @@ from collections import deque
 from pathlib import Path
 from flask import Flask, abort, redirect, render_template_string, request, session
 
-PASSWORD = os.environ.get("ADMIN_PASSWORD")
+PASSWORD = os.environ.get("asad@#80")
 if not PASSWORD:
-    sys.exit("Pehle ADMIN_PASSWORD set karo")
+    sys.exit("asad@#80")
 
 BOTS = Path(os.environ.get("DATA_DIR") or Path(__file__).resolve().parent / "bots")
 BOTS.mkdir(parents=True, exist_ok=True)
